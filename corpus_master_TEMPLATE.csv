@@ -1,0 +1,5 @@
+CiteNo,Title,Year,MethodFamily,Sensors,EvalDatasets,AddressesVibration,ConditionTags
+21,DROID-SLAM,2021,Learned,C,TUM RGB-D|EuRoC|TartanAir,no,feature-scarce
+29,Panoptic-SLAM,2024,Dynamic,C,TUM RGB-D|BONN,no,dense-dynamic|open-set
+93,Terrain-adaptive LiDAR-inertial,2026,LiDAR-I,L|I,own,yes,vibration|rough-surface
+104,TiAND-SLAM,2025,Fusion,C|L|R|G|I,TiAND-SLAM,no,feature-scarce|unstructured

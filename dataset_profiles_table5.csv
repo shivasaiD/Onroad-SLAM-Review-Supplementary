@@ -1,0 +1,8 @@
+Dataset,CiteNo,g,s,t,c
+KITTI,100,0,0,0,0
+nuScenes,101,0,0,1,1
+Boreas,102,0,0,0,2
+NTU4DRadLM,103,1,0,1,2
+TiAND-SLAM,104,1,1,1,1
+IDD,97,1,1,2,1
+ORAD-3D,105,2,2,1,2

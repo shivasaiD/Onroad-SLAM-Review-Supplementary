@@ -1,0 +1,8 @@
+Condition,LiDAR-I,VIO,Radar,Thermal,Fusion,Feature,Learned,Dynamic,NeRF,3DGS
+Feature-scarce/textureless (G2),filled,half,half,half,filled,open,half,open,half,half
+Dense dynamic traffic (G1),half,open,half,open,half,open,half,filled,open,half
+Adverse weather rain/fog/snow (G3),half,open,filled,half,filled,open,open,open,open,open
+Low-light/night (reference),filled,open,filled,filled,filled,open,open,open,open,open
+Vibration/rough surface (G4),half,half,half,open,half,half,half,open,open,open
+Scale drift/large-scale (reference),filled,half,half,open,filled,half,half,half,open,open
+Unknown/open-set actors (G6),open,open,open,open,open,open,half,filled,open,open
